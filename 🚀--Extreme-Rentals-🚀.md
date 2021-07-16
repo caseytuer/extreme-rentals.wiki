@@ -1,13 +1,13 @@
 _An Airbnb clone for renting all things extreme_
 
 # 👨‍💻 Front-End 
--React
--Redux
--CSS
+- React
+- Redux
+- CSS
 
 #  Back-End 🥷
--Express
--Sequelize
+- Express
+- Sequelize
 
 ## MVPs
 
