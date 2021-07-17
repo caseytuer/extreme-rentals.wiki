@@ -1,0 +1,1 @@
+![Extreme Rentals Database Schema](https://ibb.co/PFkBy4Z)
