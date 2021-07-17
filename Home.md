@@ -1,3 +1,5 @@
+# 🚀 Extreme Rentals 🚀
+
 _An Airbnb clone for renting all things extreme_
 
 ## 👨‍💻 Front-End 
