@@ -1,6 +1,6 @@
 # 🚀 Extreme Rentals 🚀
 
-_An Airbnb clone for renting all things extreme_
+_An application for renting all things extreme, inspired by Airbnb_
 
 ## 👨‍💻 Front-End 
 - React
